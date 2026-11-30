@@ -5,12 +5,15 @@ local fts_by_formatter = {
 		"astro",
 		"css",
 		"graphql",
+		"html",
 		"javascript",
 		"javascriptreact",
 		"json",
 		"jsonc",
+		"markdown",
 		"typescript",
 		"typescriptreact",
+		"yaml",
 	},
 
 	["clang-format"] = {
