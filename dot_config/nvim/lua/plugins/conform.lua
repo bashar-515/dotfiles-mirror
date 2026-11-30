@@ -2,6 +2,7 @@ vim.pack.add({ gh("stevearc/conform.nvim") })
 
 local fts_by_formatter = {
 	["biome-check"] = {
+		"astro",
 		"css",
 		"graphql",
 		"javascript",
