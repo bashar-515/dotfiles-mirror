@@ -39,9 +39,9 @@ lsp.enable("svelte")
 lsp.config("tailwindcss", { capabilities = capabilities })
 lsp.enable("tailwindcss")
 
--- typescript-language-server typescript: npm
-lsp.config("ts_ls", { capabilities = capabilities })
-lsp.enable("ts_ls")
+-- typescript@7: mise
+lsp.config("tsgo", { capabilities = capabilities, cmd = { "tsc", "--lsp", "--stdio" } })
+lsp.enable("tsgo")
 
 -- yaml-language-server: npm
 lsp.config("yamlls", { capabilities = capabilities })
