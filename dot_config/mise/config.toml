@@ -8,7 +8,7 @@ pnpm = "latest"
 
 "npm:@earendil-works/pi-coding-agent" = "latest"
 
-"npm:portless" = "latest"
+"npm:portless" = "0.19.0"
 
 "npm:@astrojs/language-server" = "latest"
 "npm:@prisma/language-server" = "latest"
