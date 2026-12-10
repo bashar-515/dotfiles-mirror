@@ -11,6 +11,7 @@ local fts_by_formatter = {
 		"json",
 		"jsonc",
 		"markdown",
+		"svelte",
 		"typescript",
 		"typescriptreact",
 		"yaml",
@@ -66,6 +67,10 @@ local fts_by_formatter = {
 
 	stylua = {
 		"lua",
+	},
+
+	xmllint = {
+		"xml",
 	},
 }
 
