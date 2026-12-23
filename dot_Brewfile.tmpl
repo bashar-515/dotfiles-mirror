@@ -38,32 +38,7 @@ cask "spotify"
 cask "claude-code@latest"
 cask "raycast"
 
+cask "obs"
+cask "zoom"
 cask "logi-options+"
 cask "logitech-g-hub"
-cask "obs"
-
-{{- if eq .profile "clad" }}
-
-tap "dopplerhq/doppler"
-
-brew "just"
-
-brew "poppler"
-brew "qpdf"
-
-brew "awscli"
-brew "postgresql"
-brew "railway"
-
-cask "docker-desktop"
-cask "libreoffice"
-
-cask "dopplerhq/doppler/doppler", trusted: true
-
-cask "utm"
-
-{{- else }}
-
-cask "zoom"
-
-{{- end}}
