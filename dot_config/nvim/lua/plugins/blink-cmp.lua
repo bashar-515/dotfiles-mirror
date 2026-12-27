@@ -1,5 +1,6 @@
-vim.pack.add { gh "saghen/blink.cmp" }
+vim.pack.add({ gh("saghen/blink.lib"), gh("saghen/blink.cmp") })
 
-require"blink.cmp".setup {
-    keymap = { preset = "enter" },
-}
+local cmp = require("blink.cmp")
+
+cmp.build():pwait()
+cmp.setup()
