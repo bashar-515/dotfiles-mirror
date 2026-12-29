@@ -12,3 +12,15 @@ Host github.com
 Host gitlab.com
     IdentityFile ~/.ssh/id_ed25519_gitlab.pub
     IdentitiesOnly yes
+
+Host pi
+    HostName pi.local
+    User beesho
+    IdentityFile ~/.ssh/id_ed25519_pi.pub
+    IdentitiesOnly yes
+
+Host mac
+    HostName mac.local
+    User beesho
+    IdentityFile ~/.ssh/id_ed25519_mac.pub
+    IdentitiesOnly yes
