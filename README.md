@@ -10,7 +10,7 @@ brew install chezmoi
 brew install --cask 1password
 ```
 
-Enable 1Password's SSH Agent and CLI integration.
+Enable 1Password's SSH Agent.
 
 ```
 chezmoi init --apply https://codeberg.org/bashar-515/dotfiles.git
